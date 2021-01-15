@@ -8,3 +8,21 @@
 
 
 ![i love dominor](https://p0.pikist.com/photos/992/37/dominar-bajaj-leh-ladakh-mesmerizing-mountains-roadtrip-biking-bikers-riding-life.jpg)
+
+
+
+
+
+
+
+![my dream](https://github.com/AKHILESHKHASBAVI/DEMO1/blob/main/ladahak.jpg)
+
+
+
+
+|sl.no|place|day|
+|-----|-----|---|
+|1|ladakh|monday|
+|2|goa|thursday|
+|3|himical|tuesday|
+
